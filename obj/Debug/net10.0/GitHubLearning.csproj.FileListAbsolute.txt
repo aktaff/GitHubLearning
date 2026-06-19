@@ -1,0 +1,14 @@
+C:\Users\andre\Documents\GitHubLearning\bin\Debug\net10.0\GitHubLearning.exe
+C:\Users\andre\Documents\GitHubLearning\bin\Debug\net10.0\GitHubLearning.deps.json
+C:\Users\andre\Documents\GitHubLearning\bin\Debug\net10.0\GitHubLearning.runtimeconfig.json
+C:\Users\andre\Documents\GitHubLearning\bin\Debug\net10.0\GitHubLearning.dll
+C:\Users\andre\Documents\GitHubLearning\bin\Debug\net10.0\GitHubLearning.pdb
+C:\Users\andre\Documents\GitHubLearning\obj\Debug\net10.0\GitHubLearning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Documents\GitHubLearning\obj\Debug\net10.0\GitHubLearning.AssemblyInfoInputs.cache
+C:\Users\andre\Documents\GitHubLearning\obj\Debug\net10.0\GitHubLearning.AssemblyInfo.cs
+C:\Users\andre\Documents\GitHubLearning\obj\Debug\net10.0\GitHubLearning.csproj.CoreCompileInputs.cache
+C:\Users\andre\Documents\GitHubLearning\obj\Debug\net10.0\GitHubLearning.dll
+C:\Users\andre\Documents\GitHubLearning\obj\Debug\net10.0\refint\GitHubLearning.dll
+C:\Users\andre\Documents\GitHubLearning\obj\Debug\net10.0\GitHubLearning.pdb
+C:\Users\andre\Documents\GitHubLearning\obj\Debug\net10.0\GitHubLearning.genruntimeconfig.cache
+C:\Users\andre\Documents\GitHubLearning\obj\Debug\net10.0\ref\GitHubLearning.dll
